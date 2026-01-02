@@ -1,0 +1,114 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0px;
+}
+
+.bg-container {
+    background-color: #eff7ff;
+    height: 65vh;
+    width: 35vw;
+    margin: 30px;
+}
+
+.sub-container {
+    background-color: #0b4870;
+    height: 65vh;
+    width: 30vw;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 20px;
+
+}
+
+.image {
+    height: 12vh;
+    width: 12vw;
+}
+
+.heading {
+    font-size: 20px;
+    color: white;
+    font-family: "Roboto";
+}
+
+.para {
+    font-size: 12px;
+    color: white;
+    font-family: "Roboto";
+}
+
+.line {
+    border: solid;
+    height: 1px;
+    background-color: #f4f3f3;
+    margin: 20px 0;
+    color: #f4f3f3;
+    border-color: #f4f3f3;
+    width: 25vw;
+    border-width: 2px;
+
+}
+
+
+@media (min-width: 768px),
+(min-width: 992px) and (min-width: 1200px) {
+    .bg-container {
+        background-color: #eff7ff;
+        height: 55vh;
+        width: 80vw;
+        margin: 30px;
+    }
+
+    .sub-container {
+        background-color: #0b4870;
+        height: 55vh;
+        width: 80vw;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding-top: 20px;
+
+    }
+
+    .image {
+        height: 12vh;
+        width: 12vw;
+        order: 0;
+    }
+
+    .heading {
+        font-size: 20px;
+        color: white;
+        font-family: "Roboto";
+        order: 1;
+    }
+
+    .para {
+        font-size: 12px;
+        color: white;
+        font-family: "Roboto";
+        order: 1;
+    }
+
+    .line {
+        border: solid;
+        height: 1px;
+        background-color: #f4f3f3;
+        margin: 20px 0;
+        color: #f4f3f3;
+        border-color: #f4f3f3;
+        width: 70vw;
+        border-width: 2px;
+
+    }
+}
